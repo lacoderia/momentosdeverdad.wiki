@@ -1,16 +1,26 @@
-# 1. Como usuario, quiero poder revisar historias de otras personas  
+# 1. Como usuario, quiero ver los momentos de verdad de cada lugar.  
 Reglas:  
-- Si está activo el GPS del browser y si se está cerca de una ubicación designada, debe mostrar las historias de ese lugar  
+- Si se tiene permiso del navegador para obtener la locación del usuario, usarla para determinar si se encuentra cerca de uno de los lugares de la promoción. En caso de que así sea, seleccionar el lugar en la lista y cargar las historias de dicho lugar  
+- Si no se tiene acceso a la locación o no se encuentra cerca de ningún lugar de la promoción, no seleccionar ningún lugar en la lista  
+- Las historias se muestran ordenadas por fecha de creación descendiente, las más recientes primero  
 
-# 2. Como usuario quiero poder subir mi momento  
+# 2. Como usuario quiero compartir un momento de verdad.  
 Reglas:  
-- Se debe seleccionar una ubicación, un lugar, una foto como parte del momento
-- Se le pedirá un nombre y un correo electrónico para poder participar  
+- Un momento de verdad está compuesto por: un lugar, una foto, un texto descriptivo, el nombre del autor, el correo del autor.
+- Si se tiene permiso del navegador para obtener la locación del usuario, usarla para determinar si se encuentra cerca de uno de los lugares de la promoción. En caso de que así sea, seleccionar el lugar para el momento de verdad  
+- Si no se tiene acceso a la locación o no se encuentra cerca de ningún lugar de la promoción, no seleccionar de manera automática el lugar del momento de verdad  
 
-# 3. Como usuario, quiero poder votar en las historias
-Reglas:
-- Como no existe perfil de usuario, es imposible controlar que un mismo usuario vote muchas veces por un usuario, pero se debe deshabilitar o intentar impedir en la manera de lo posible
+# 3. Como usuario quiero marcar un momento de verdad como "verdadero" o "falso".  
+Reglas:  
+- Como no existe perfil de usuario, es imposible controlar que un usuario marque como verdadero o falso múltiples veces el mismo momento de verdad. Debemos prevenir esto de alguna forma (localStorage)  
 
-# 4. Como administrador, quiero poder bloquear historias que no son adecuadas
-Reglas:
-- El usuario administrador ve la lista de las historias con foto y descripción  
+# 4. Como administrador quiero agregar y modificar lugares participantes  
+Reglas:  
+- Se puede desactivar un lugar, pero no borrarlo  
+- Utilizar un mapa de google para definir la posición geográfica y el radio para detectar cercanía con el lugar  
+
+# 5. Como administrador quiero visualizar y controlar los momentos de verdad  
+Reglas:  
+- Puede filtrarse por lugar y ordenar por fecha, no. de votos "verdadero", no. de votos "falso"  
+- Puede descargarse en formato CSV  
+- Pueden marcarse como inactivos aquellos momentos de verdad inapropiados
