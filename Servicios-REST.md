@@ -17,7 +17,7 @@ GET /stories/by_place.json?place_id=ID
 _http://localhost:3000/stories/by_place.json?place_id=ID_  
 Gets stories by place  
 **Parameters:**  
-- place_id (integer, required)
+- place_id (integer, required)  
 Returns an array of story objects  
 **Result data structure:**  
 - story object
