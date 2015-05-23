@@ -33,7 +33,7 @@ Returns an array of story objects
     - author_email (string)  
 
 ### Mark story 
-POST /stories/ID/mark.json
+POST /stories/ID/mark.json  
 _http://localhost:3000/stories/ID/mark.json_  
 Marks a story as true or false, increasing its _vote_plus_ or _vote_minus_ value  
 **URL Parameters:**  
