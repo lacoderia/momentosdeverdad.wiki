@@ -31,3 +31,26 @@ Returns an array of story objects
     - picture (string)  
     - author_name (string)  
     - author_email (string)  
+
+### Mark story 
+POST /stories/ID/mark.json
+_http://localhost:3000/stories/ID/mark.json_  
+Marks a story as true or false, increasing its _vote_plus_ or _vote_minus_ value  
+**URL Parameters:**  
+- ID: story's id (integer)   
+
+**Body Parameters:**  
+- real: true or false (string)  
+
+Returns the updated story object  
+**Result data structure:**  
+- story object
+    - id (integer)  
+    - place_id (integer)
+    - description (string)  
+    - vote_plus (integer)  
+    - vote_minus (integer)  
+    - active (boolean)  
+    - picture (string)  
+    - author_name (string)  
+    - author_email (string)  
