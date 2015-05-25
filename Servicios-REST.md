@@ -11,6 +11,44 @@ Examples:
 #Services  
 ## Places  
 
+### Available  
+GET /places/available.json  
+_http://localhost:3000/places/available.json_  
+Get all the places that are marked as active  
+
+Returns an array of place objects  
+**Result data structure:**  
+- place object  
+    - id (integer)  
+    - category (string)  
+    - description (string)  
+    - name (string)  
+    - longitude (float)  
+    - latitude (float)  
+    - active (boolean)  
+    - ratio (float)  
+
+### Get by latitude and longitude  
+
+GET /places/by_lat_long.json  
+_http://localhost:3000/places/by_lat_long.json_  
+Get the place(s) that are inside a place's radius  
+**Parameters**  
+- lat (float, query param required)  
+- long (float, query param required)  
+
+Returns an array of place objects, empty if no match was found.  
+**Result data structure:**  
+- place object  
+    - id (integer)  
+    - category (string)  
+    - description (string)  
+    - name (string)  
+    - longitude (float)  
+    - latitude (float)  
+    - active (boolean)  
+    - ratio (float)  
+
 ## Stories  
 ### Get by place id    
 GET /stories/by_place.json?place_id=ID
