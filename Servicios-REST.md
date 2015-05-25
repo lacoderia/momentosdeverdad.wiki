@@ -37,7 +37,7 @@ Get the place(s) that are inside a place's radius
 - lat (float, query param required)  
 - long (float, query param required)  
 
-Returns an array of place objects, empty if no match was found.  
+Returns an array of place objects, null if no match was found.  
 **Result data structure:**  
 - place object  
     - id (integer)  
