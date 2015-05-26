@@ -92,3 +92,33 @@ Returns the updated story object
     - picture (string)  
     - author_name (string)  
     - author_email (string)  
+
+### Create story 
+POST /stories.json  
+_http://localhost:3000/stories.json_  
+Creates a story  
+
+**Body Parameters:**  
+- story object  
+    - place_id (integer, required)  
+    - description (text, required)  
+    - picture (picture base 64 object, required)  
+    - user_attributes (user object, required)  
+          - name (string, required)  
+          - email (string, required)  
+
+Returns a story object  
+**Result data structure:**  
+- story object
+    - id (integer)  
+    - place_id (integer)  
+    - description (string)  
+    - vote_plus (integer)  
+    - vote_minus (integer)  
+    - picture object
+        - uid (string)  
+        - source (complete URL - string)  
+    - user object  
+        - id (integer)  
+        - name (string)  
+        - email (string)  
