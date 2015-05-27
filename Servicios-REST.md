@@ -10,7 +10,6 @@ Examples:
 
 #Services  
 ## Places  
-
 ### Available  
 GET /places/available.json  
 _http://localhost:3000/places/available.json_  
@@ -50,6 +49,25 @@ Returns an array of place objects, null if no match was found.
     - ratio (float)  
 
 ## Stories  
+### Get by story id  
+GET /stories/ID.json
+_http://localhost:3000/stories/ID.json
+Gets stories by id  
+**Parameters:**  
+- ID (integer, required)  
+
+**Result data structure:**  
+- story object
+    - id (integer)  
+    - place_id (integer)
+    - description (string)  
+    - vote_plus (integer)  
+    - vote_minus (integer)  
+    - active (boolean)  
+    - picture (string)  
+    - author_name (string)  
+    - author_email (string)  
+
 ### Get by place id    
 GET /stories/by_place.json?place_id=ID
 _http://localhost:3000/stories/by_place.json?place_id=ID_  
