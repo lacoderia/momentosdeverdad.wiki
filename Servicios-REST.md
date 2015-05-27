@@ -122,3 +122,43 @@ Returns a story object
         - id (integer)  
         - name (string)  
         - email (string)  
+
+## Facebook  
+### Setup  
+Add the following script after the opening _<body>_ tag on each page you want to load it:  
+`window.fbAsyncInit = function() {`  
+    `FB.init({`  
+      `appId      : '907881252606673',`  
+      `xfbml      : true,`  
+      `version    : 'v2.3'`  
+    `});`  
+  `};`  
+  
+  `(function(d, s, id){`  
+     `var js, fjs = d.getElementsByTagName(s)[0];`  
+     `if (d.getElementById(id)) {return;}`  
+     `js = d.createElement(s); js.id = id;`  
+     `js.src = "//connect.facebook.net/en_US/sdk.js";`  
+     `fjs.parentNode.insertBefore(js, fjs);`  
+   `  }(document, 'script', 'facebook-jssdk'));`  
+  
+### Share on Facebook  
+Use the following JS function:  
+`function shareFB() {`  
+  `FB.ui({`  
+    `method: 'feed',`  
+    `name: Name,`  
+    `caption: Caption,`  
+    `description: Description,`  
+    `link: URL`,  
+    `picture: Picture`,  
+  `}, function(response){`    
+  `});`
+`}`
+
+**Parameters:**  
+- Name: Momentos de Verdad: + Venue's name (string)  
+- Caption: Use author's name (string)  
+- Description: Use story's description (string)  
+- URL: Use story's URL. (string)  
+- Picture: Use story's picture URL (string)  
