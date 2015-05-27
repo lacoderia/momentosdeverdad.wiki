@@ -50,8 +50,8 @@ Returns an array of place objects, null if no match was found.
 
 ## Stories  
 ### Get by story id  
-GET /stories/ID.json
-_http://localhost:3000/stories/ID.json
+GET /stories/ID.json  
+_http://localhost:3000/stories/ID.json  
 Gets stories by id  
 **Parameters:**  
 - ID (integer, required)  
