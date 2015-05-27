@@ -68,7 +68,6 @@ Gets stories by id
     - author_email (string)  
     - place (object):  
         - id (integer)  
-        - category (string)  
         - description (string)  
         - name (string)  
         - longitude (float)  
