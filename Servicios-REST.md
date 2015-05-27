@@ -59,7 +59,6 @@ Gets stories by id
 **Result data structure:**  
 - story object
     - id (integer)  
-    - place_id (integer)
     - description (string)  
     - vote_plus (integer)  
     - vote_minus (integer)  
@@ -67,6 +66,14 @@ Gets stories by id
     - picture (string)  
     - author_name (string)  
     - author_email (string)  
+    - place (object):  
+        - id (integer)  
+        - category (string)  
+        - description (string)  
+        - name (string)  
+        - longitude (float)  
+        - latitude (float)  
+        - ratio (float) 
 
 ### Get by place id    
 GET /stories/by_place.json?place_id=ID
