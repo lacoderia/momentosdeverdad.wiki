@@ -27,6 +27,28 @@ Returns an array of place objects
     - active (boolean)  
     - ratio (float)  
 
+### Get nearest by latitude and longitude  
+
+GET /places/nearest_by_lat_long.json  
+_http://localhost:3000/places/nearest_by_lat_long.json_  
+Get the nearest places from a lat, long coordinate
+**Parameters**  
+- lat (float, query param required)  
+- long (float, query param required)  
+
+Returns an array of place objects, null ONLY if no places are saved in the database.
+**Result data structure:**  
+- place object  
+    - id (integer)  
+    - category (string)  
+    - description (string)  
+    - name (string)  
+    - longitude (float)  
+    - latitude (float)  
+    - active (boolean)  
+    - ratio (float)  
+
+
 ### Get by latitude and longitude  
 
 GET /places/by_lat_long.json  
